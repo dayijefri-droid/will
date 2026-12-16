@@ -1,3 +1,4 @@
 requests
 beautifulsoup4
 .github/workflows/run-bot.yml
+Abhängigkeiten hinzufügen
